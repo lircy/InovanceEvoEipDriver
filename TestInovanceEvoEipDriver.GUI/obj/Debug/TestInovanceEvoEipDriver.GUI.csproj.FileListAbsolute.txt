@@ -1,0 +1,11 @@
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\bin\Debug\TestInovanceEvoEipDriver.GUI.exe
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\bin\Debug\TestInovanceEvoEipDriver.GUI.pdb
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\bin\Debug\InovanceEvoEipDriver.dll
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\bin\Debug\Net4x.Extensions.Logging.Abstractions.dll
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\obj\Debug\TestInovanceEvoEipDriver.GUI.csprojAssemblyReference.cache
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\obj\Debug\TestInovanceEvoEipDriver.GUI.Form1.resources
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\obj\Debug\TestInovanceEvoEipDriver.GUI.csproj.GenerateResource.cache
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\obj\Debug\TestInovanceEvoEipDriver.GUI.csproj.CoreCompileInputs.cache
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\obj\Debug\TestInovanceEvoEipDriver.GUI.csproj.CopyComplete
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\obj\Debug\TestInovanceEvoEipDriver.GUI.exe
+D:\KimiWorkspace\Omron\SoftwareRelease\InovanceEvoEipDriver\TestInovanceEvoEipDriver.GUI\obj\Debug\TestInovanceEvoEipDriver.GUI.pdb
