@@ -61,13 +61,12 @@ driver.Disconnect();                       // idempotent; Dispose() is equivalen
 
 ## API Reference
 
-### InovanceEvoEipDriver
+### InovanceEvoEipDriver — Methods
 
 | Member | Description |
 |---|---|
 | `bool Connect(string host, int port = 44818)` | Establish TCP + CIP connection; `true` on success |
 | `void Disconnect()` | Disconnect and release the link (idempotent; `Dispose()` is equivalent) |
-| `bool IsConnected` | Connection state |
 | `bool LoadSymbolsFromFile(string path)` | Load the symbol tree from the iFA Evolution `Symbolconfiguration` XML export |
 | `bool LoadSymbolsFromPLC()` | Not supported by EVO firmware — always returns `false`; use the offline export |
 | `List<SymbolNode> Browse(string symbolPath)` | Expand one level of the tree (`null` = top level; lazy loading) |
@@ -75,9 +74,20 @@ driver.Disconnect();                       // idempotent; Dispose() is equivalen
 | `bool Read(List<string> names, out List<PValue> values)` | Batch read |
 | `bool Write(string name, PValue value)` | Single write (`PValue.Create(VarType.X, val)`) |
 | `bool Write(List<string> names, List<PValue> values)` | Batch write |
+| `bool WriteByText(string name, string text)` | Write by text, auto-parsed to the symbol type |
+
+### InovanceEvoEipDriver — Properties
+
+| Member | Description |
+|---|---|
+| `bool IsConnected` | Connection state |
+| `DeviceInfo DeviceInformation` | Device info (available after Connect) |
 | `int LastErrorCode` / `string LastErrorText` | Per-instance result of the last operation |
 | `ILogger Logger` | Optional logging injection (NullLogger when unset) |
-| Reconnect options / events | Auto-reconnect skeleton (`Reconnect.Enabled`, disabled by default) |
+| `LogLevel MinimumLogLevel` | Minimum log level forwarded to `Logger` |
+| `ReconnectOptions Reconnect` | Auto-reconnect config: `Enabled` / `MaxRetries` / `InitialDelayMs` / `MaxDelayMs` / `Multiplier` (disabled by default) |
+| `int ReconnectAttempts` | Reconnect attempt counter |
+| Events `ConnectionLost` / `Reconnecting` / `Reconnected` | Reconnect notifications (background thread; UI must marshal) |
 
 ### SymbolNode (tree node / symbol)
 
