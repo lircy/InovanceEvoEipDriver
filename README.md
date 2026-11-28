@@ -10,8 +10,8 @@ A .NET Framework communication driver for Inovance EVO series PLCs (iFA Evolutio
 
 ```
 InovanceEvoEipDriver.sln                  Solution file
-├─ Lib\                                   Prebuilt core library
-│  ├─ InovanceEvoEipDriver.dll            Core driver (namespace: INOVANCE_EVO_EIP)
+├─ Lib\                                   Prebuilt assemblies
+│  ├─ InovanceEvoEipDriver.dll            Driver library (namespace: INOVANCE_EVO_EIP)
 │  └─ Net4x.Extensions.Logging.Abstractions.dll   ILogger abstraction dependency
 ├─ TestInovanceEvoEipDriver.Console\      Console demo
 └─ TestInovanceEvoEipDriver.GUI\          WinForms demo
@@ -64,10 +64,10 @@ driver.Disconnect();                       // idempotent; Dispose() is equivalen
 Open `InovanceEvoEipDriver.sln` in Visual Studio 2017+ and build; or from the command line:
 
 ```
-MSBuild InovanceEvoEipDriver.sln /p:Configuration=Release
+MSBuild InovanceEvoEipDriver.sln /p:Configuration=Debug
 ```
 
-Both demo projects reference the prebuilt dlls in `Lib\` (no core-library source or project reference is needed).
+Both demo projects reference the prebuilt assemblies in `Lib\`.
 
 ### Test Demos
 
