@@ -125,3 +125,4 @@ Loads the offline symbol XML, connects to the PLC, prints the top-level symbol g
 - The online-tree button ("在线取树") is not supported by EVO firmware — `LoadSymbolsFromPLC()` returns `false`; always load the offline export.
 - Write-only variables on the device (e.g. certain GVL entries) return a non-zero CIP status when read: the driver reports `false` plus the device error code. This is expected device behavior, not a driver defect.
 - The driver exposes a native API and is not bound to any unified driver contract layer.
+- Struct access needs member definitions in the XML export: if the exported type carries no members, `Read` / `Write` return `false` with an explicit reason naming the symbol — no empty struct is fabricated and no silent success is reported.
